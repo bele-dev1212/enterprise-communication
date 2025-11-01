@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "320079170893",
+    "project_id": "enterprisecommunication-12281",
+    "storage_bucket": "enterprisecommunication-12281.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320079170893:android:1cb031c3b6889eff077b04",
+        "android_client_info": {
+          "package_name": "com.example.enterprisecommunication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj7D74BcM0r2DPbH-_Y5QM2PuZjrX8PDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
